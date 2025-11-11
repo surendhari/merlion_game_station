@@ -1,0 +1,366 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.merlion_game_station"
+4    android:versionCode="1"
+5    android:versionName="1.1" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="23"
+9        android:targetSdkVersion="34" />
+10    <!--
+11         The INTERNET permission is required for development. Specifically,
+12         the Flutter tool needs it to communicate with the running application
+13         to allow setting breakpoints, to provide hot reload, etc.
+14    -->
+15    <uses-permission android:name="android.permission.INTERNET" />
+15-->C:\Users\WINDOWS\OneDrive\Desktop\merlion_game_station\android\app\src\main\AndroidManifest.xml:4:11-72
+15-->C:\Users\WINDOWS\OneDrive\Desktop\merlion_game_station\android\app\src\main\AndroidManifest.xml:4:28-70
+16    <!--
+17     Required to query activities that can process text, see:
+18         https://developer.android.com/training/package-visibility and
+19         https://developer.android.com/reference/android/content/Intent#ACTION_PROCESS_TEXT.
+20
+21         In particular, this is used by the Flutter engine in io.flutter.plugin.text.ProcessTextPlugin.
+22    -->
+23    <queries>
+23-->C:\Users\WINDOWS\OneDrive\Desktop\merlion_game_station\android\app\src\main\AndroidManifest.xml:43:5-48:15
+24        <intent>
+24-->C:\Users\WINDOWS\OneDrive\Desktop\merlion_game_station\android\app\src\main\AndroidManifest.xml:44:9-47:18
+25            <action android:name="android.intent.action.PROCESS_TEXT" />
+25-->C:\Users\WINDOWS\OneDrive\Desktop\merlion_game_station\android\app\src\main\AndroidManifest.xml:45:13-72
+25-->C:\Users\WINDOWS\OneDrive\Desktop\merlion_game_station\android\app\src\main\AndroidManifest.xml:45:21-70
+26
+27            <data android:mimeType="text/plain" />
+27-->C:\Users\WINDOWS\OneDrive\Desktop\merlion_game_station\android\app\src\main\AndroidManifest.xml:46:13-50
+27-->C:\Users\WINDOWS\OneDrive\Desktop\merlion_game_station\android\app\src\main\AndroidManifest.xml:46:19-48
+28        </intent>
+29        <intent>
+29-->[com.razorpay:standard-core:1.6.56] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\873fd1d1002f282fc0a90f82b554206b\transformed\jetified-standard-core-1.6.56\AndroidManifest.xml:11:9-17:18
+30            <action android:name="android.intent.action.VIEW" />
+30-->[com.razorpay:standard-core:1.6.56] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\873fd1d1002f282fc0a90f82b554206b\transformed\jetified-standard-core-1.6.56\AndroidManifest.xml:12:13-65
+30-->[com.razorpay:standard-core:1.6.56] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\873fd1d1002f282fc0a90f82b554206b\transformed\jetified-standard-core-1.6.56\AndroidManifest.xml:12:21-62
+31
+32            <data
+32-->C:\Users\WINDOWS\OneDrive\Desktop\merlion_game_station\android\app\src\main\AndroidManifest.xml:46:13-50
+33                android:mimeType="*/*"
+33-->C:\Users\WINDOWS\OneDrive\Desktop\merlion_game_station\android\app\src\main\AndroidManifest.xml:46:19-48
+34                android:scheme="*" />
+35        </intent>
+36        <intent>
+36-->[com.razorpay:standard-core:1.6.56] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\873fd1d1002f282fc0a90f82b554206b\transformed\jetified-standard-core-1.6.56\AndroidManifest.xml:18:9-27:18
+37            <action android:name="android.intent.action.VIEW" />
+37-->[com.razorpay:standard-core:1.6.56] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\873fd1d1002f282fc0a90f82b554206b\transformed\jetified-standard-core-1.6.56\AndroidManifest.xml:12:13-65
+37-->[com.razorpay:standard-core:1.6.56] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\873fd1d1002f282fc0a90f82b554206b\transformed\jetified-standard-core-1.6.56\AndroidManifest.xml:12:21-62
+38
+39            <category android:name="android.intent.category.BROWSABLE" />
+39-->[com.razorpay:standard-core:1.6.56] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\873fd1d1002f282fc0a90f82b554206b\transformed\jetified-standard-core-1.6.56\AndroidManifest.xml:21:13-74
+39-->[com.razorpay:standard-core:1.6.56] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\873fd1d1002f282fc0a90f82b554206b\transformed\jetified-standard-core-1.6.56\AndroidManifest.xml:21:23-71
+40
+41            <data
+41-->C:\Users\WINDOWS\OneDrive\Desktop\merlion_game_station\android\app\src\main\AndroidManifest.xml:46:13-50
+42                android:host="pay"
+43                android:mimeType="*/*"
+43-->C:\Users\WINDOWS\OneDrive\Desktop\merlion_game_station\android\app\src\main\AndroidManifest.xml:46:19-48
+44                android:scheme="upi" />
+45        </intent>
+46        <intent>
+46-->[com.razorpay:standard-core:1.6.56] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\873fd1d1002f282fc0a90f82b554206b\transformed\jetified-standard-core-1.6.56\AndroidManifest.xml:28:9-30:18
+47            <action android:name="android.intent.action.MAIN" />
+47-->[com.razorpay:standard-core:1.6.56] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\873fd1d1002f282fc0a90f82b554206b\transformed\jetified-standard-core-1.6.56\AndroidManifest.xml:29:13-65
+47-->[com.razorpay:standard-core:1.6.56] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\873fd1d1002f282fc0a90f82b554206b\transformed\jetified-standard-core-1.6.56\AndroidManifest.xml:29:21-62
+48        </intent>
+49        <intent>
+49-->[com.razorpay:standard-core:1.6.56] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\873fd1d1002f282fc0a90f82b554206b\transformed\jetified-standard-core-1.6.56\AndroidManifest.xml:31:9-35:18
+50            <action android:name="android.intent.action.SEND" />
+50-->[com.razorpay:standard-core:1.6.56] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\873fd1d1002f282fc0a90f82b554206b\transformed\jetified-standard-core-1.6.56\AndroidManifest.xml:32:13-65
+50-->[com.razorpay:standard-core:1.6.56] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\873fd1d1002f282fc0a90f82b554206b\transformed\jetified-standard-core-1.6.56\AndroidManifest.xml:32:21-62
+51
+52            <data android:mimeType="*/*" />
+52-->C:\Users\WINDOWS\OneDrive\Desktop\merlion_game_station\android\app\src\main\AndroidManifest.xml:46:13-50
+52-->C:\Users\WINDOWS\OneDrive\Desktop\merlion_game_station\android\app\src\main\AndroidManifest.xml:46:19-48
+53        </intent>
+54        <intent>
+54-->[com.razorpay:standard-core:1.6.56] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\873fd1d1002f282fc0a90f82b554206b\transformed\jetified-standard-core-1.6.56\AndroidManifest.xml:36:9-38:18
+55            <action android:name="rzp.device_token.share" />
+55-->[com.razorpay:standard-core:1.6.56] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\873fd1d1002f282fc0a90f82b554206b\transformed\jetified-standard-core-1.6.56\AndroidManifest.xml:37:13-61
+55-->[com.razorpay:standard-core:1.6.56] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\873fd1d1002f282fc0a90f82b554206b\transformed\jetified-standard-core-1.6.56\AndroidManifest.xml:37:21-58
+56        </intent>
+57    </queries> <!-- Include required permissions for Google Maps API to run. -->
+58    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+58-->[com.google.android.gms:play-services-maps:17.0.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\97ce52e0077c026e7569acdeb9aef655\transformed\jetified-play-services-maps-17.0.0\AndroidManifest.xml:23:5-79
+58-->[com.google.android.gms:play-services-maps:17.0.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\97ce52e0077c026e7569acdeb9aef655\transformed\jetified-play-services-maps-17.0.0\AndroidManifest.xml:23:22-76
+59
+60    <uses-feature
+60-->[com.google.android.gms:play-services-maps:17.0.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\97ce52e0077c026e7569acdeb9aef655\transformed\jetified-play-services-maps-17.0.0\AndroidManifest.xml:26:5-28:35
+61        android:glEsVersion="0x00020000"
+61-->[com.google.android.gms:play-services-maps:17.0.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\97ce52e0077c026e7569acdeb9aef655\transformed\jetified-play-services-maps-17.0.0\AndroidManifest.xml:27:9-41
+62        android:required="true" />
+62-->[com.google.android.gms:play-services-maps:17.0.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\97ce52e0077c026e7569acdeb9aef655\transformed\jetified-play-services-maps-17.0.0\AndroidManifest.xml:28:9-32
+63
+64    <permission
+64-->[androidx.core:core:1.13.1] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\c74f1aa271eeb587aa807a3ce3f85f41\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+65        android:name="com.example.merlion_game_station.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+65-->[androidx.core:core:1.13.1] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\c74f1aa271eeb587aa807a3ce3f85f41\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+66        android:protectionLevel="signature" />
+66-->[androidx.core:core:1.13.1] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\c74f1aa271eeb587aa807a3ce3f85f41\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+67
+68    <uses-permission android:name="com.example.merlion_game_station.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+68-->[androidx.core:core:1.13.1] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\c74f1aa271eeb587aa807a3ce3f85f41\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+68-->[androidx.core:core:1.13.1] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\c74f1aa271eeb587aa807a3ce3f85f41\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+69
+70    <application
+71        android:name="android.app.Application"
+72        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+72-->[androidx.core:core:1.13.1] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\c74f1aa271eeb587aa807a3ce3f85f41\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+73        android:debuggable="true"
+74        android:enableOnBackInvokedCallback="true"
+75        android:extractNativeLibs="false"
+76        android:icon="@mipmap/ic_launcher"
+77        android:label="MerlionGames" >
+78        <activity
+79            android:name="com.example.merlion_game_station.MainActivity"
+80            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode"
+81            android:exported="true"
+82            android:hardwareAccelerated="true"
+83            android:launchMode="singleTop"
+84            android:taskAffinity=""
+85            android:theme="@style/LaunchTheme"
+86            android:windowSoftInputMode="adjustResize" >
+87
+88            <!--
+89                 Specifies an Android theme to apply to this Activity as soon as
+90                 the Android process has started. This theme is visible to the user
+91                 while the Flutter UI initializes. After that, this theme continues
+92                 to determine the Window background behind the Flutter UI.
+93            -->
+94            <meta-data
+95                android:name="io.flutter.embedding.android.NormalTheme"
+96                android:resource="@style/NormalTheme" />
+97
+98            <intent-filter>
+99                <action android:name="android.intent.action.MAIN" />
+99-->[com.razorpay:standard-core:1.6.56] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\873fd1d1002f282fc0a90f82b554206b\transformed\jetified-standard-core-1.6.56\AndroidManifest.xml:29:13-65
+99-->[com.razorpay:standard-core:1.6.56] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\873fd1d1002f282fc0a90f82b554206b\transformed\jetified-standard-core-1.6.56\AndroidManifest.xml:29:21-62
+100
+101                <category android:name="android.intent.category.LAUNCHER" />
+102            </intent-filter>
+103        </activity>
+104        <!--
+105             Don't delete the meta-data below.
+106             This is used by the Flutter tool to generate GeneratedPluginRegistrant.java
+107        -->
+108        <meta-data
+109            android:name="flutterEmbedding"
+110            android:value="2" />
+111
+112        <provider
+112-->[:image_picker_android] C:\Users\WINDOWS\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+1\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:9:9-17:20
+113            android:name="io.flutter.plugins.imagepicker.ImagePickerFileProvider"
+113-->[:image_picker_android] C:\Users\WINDOWS\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+1\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:10:13-82
+114            android:authorities="com.example.merlion_game_station.flutter.image_provider"
+114-->[:image_picker_android] C:\Users\WINDOWS\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+1\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:11:13-74
+115            android:exported="false"
+115-->[:image_picker_android] C:\Users\WINDOWS\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+1\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:12:13-37
+116            android:grantUriPermissions="true" >
+116-->[:image_picker_android] C:\Users\WINDOWS\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+1\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:13:13-47
+117            <meta-data
+117-->[:image_picker_android] C:\Users\WINDOWS\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+1\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:14:13-16:75
+118                android:name="android.support.FILE_PROVIDER_PATHS"
+118-->[:image_picker_android] C:\Users\WINDOWS\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+1\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:15:17-67
+119                android:resource="@xml/flutter_image_picker_file_paths" />
+119-->[:image_picker_android] C:\Users\WINDOWS\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+1\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:16:17-72
+120        </provider> <!-- Trigger Google Play services to install the backported photo picker module. -->
+121        <service
+121-->[:image_picker_android] C:\Users\WINDOWS\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+1\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:19:9-31:19
+122            android:name="com.google.android.gms.metadata.ModuleDependencies"
+122-->[:image_picker_android] C:\Users\WINDOWS\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+1\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:20:13-78
+123            android:enabled="false"
+123-->[:image_picker_android] C:\Users\WINDOWS\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+1\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:21:13-36
+124            android:exported="false" >
+124-->[:image_picker_android] C:\Users\WINDOWS\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+1\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:22:13-37
+125            <intent-filter>
+125-->[:image_picker_android] C:\Users\WINDOWS\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+1\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:24:13-26:29
+126                <action android:name="com.google.android.gms.metadata.MODULE_DEPENDENCIES" />
+126-->[:image_picker_android] C:\Users\WINDOWS\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+1\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:25:17-94
+126-->[:image_picker_android] C:\Users\WINDOWS\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+1\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:25:25-91
+127            </intent-filter>
+128
+129            <meta-data
+129-->[:image_picker_android] C:\Users\WINDOWS\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+1\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:28:13-30:36
+130                android:name="photopicker_activity:0:required"
+130-->[:image_picker_android] C:\Users\WINDOWS\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+1\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:29:17-63
+131                android:value="" />
+131-->[:image_picker_android] C:\Users\WINDOWS\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+1\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:30:17-33
+132        </service>
+133
+134        <activity
+134-->[:url_launcher_android] C:\Users\WINDOWS\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_android-6.3.20\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:8:9-11:74
+135            android:name="io.flutter.plugins.urllauncher.WebViewActivity"
+135-->[:url_launcher_android] C:\Users\WINDOWS\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_android-6.3.20\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:9:13-74
+136            android:exported="false"
+136-->[:url_launcher_android] C:\Users\WINDOWS\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_android-6.3.20\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:10:13-37
+137            android:theme="@android:style/Theme.NoTitleBar.Fullscreen" />
+137-->[:url_launcher_android] C:\Users\WINDOWS\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_android-6.3.20\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:11:13-71
+138
+139        <uses-library
+139-->[androidx.window:window:1.2.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\7a0ee5c564ac1dcd1579bab7d805d293\transformed\jetified-window-1.2.0\AndroidManifest.xml:23:9-25:40
+140            android:name="androidx.window.extensions"
+140-->[androidx.window:window:1.2.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\7a0ee5c564ac1dcd1579bab7d805d293\transformed\jetified-window-1.2.0\AndroidManifest.xml:24:13-54
+141            android:required="false" />
+141-->[androidx.window:window:1.2.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\7a0ee5c564ac1dcd1579bab7d805d293\transformed\jetified-window-1.2.0\AndroidManifest.xml:25:13-37
+142        <uses-library
+142-->[androidx.window:window:1.2.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\7a0ee5c564ac1dcd1579bab7d805d293\transformed\jetified-window-1.2.0\AndroidManifest.xml:26:9-28:40
+143            android:name="androidx.window.sidecar"
+143-->[androidx.window:window:1.2.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\7a0ee5c564ac1dcd1579bab7d805d293\transformed\jetified-window-1.2.0\AndroidManifest.xml:27:13-51
+144            android:required="false" />
+144-->[androidx.window:window:1.2.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\7a0ee5c564ac1dcd1579bab7d805d293\transformed\jetified-window-1.2.0\AndroidManifest.xml:28:13-37
+145
+146        <activity
+146-->[com.razorpay:standard-core:1.6.56] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\873fd1d1002f282fc0a90f82b554206b\transformed\jetified-standard-core-1.6.56\AndroidManifest.xml:42:9-50:20
+147            android:name="com.razorpay.CheckoutActivity"
+147-->[com.razorpay:standard-core:1.6.56] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\873fd1d1002f282fc0a90f82b554206b\transformed\jetified-standard-core-1.6.56\AndroidManifest.xml:43:13-57
+148            android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
+148-->[com.razorpay:standard-core:1.6.56] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\873fd1d1002f282fc0a90f82b554206b\transformed\jetified-standard-core-1.6.56\AndroidManifest.xml:44:13-83
+149            android:exported="false"
+149-->[com.razorpay:standard-core:1.6.56] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\873fd1d1002f282fc0a90f82b554206b\transformed\jetified-standard-core-1.6.56\AndroidManifest.xml:45:13-37
+150            android:theme="@style/CheckoutTheme" >
+150-->[com.razorpay:standard-core:1.6.56] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\873fd1d1002f282fc0a90f82b554206b\transformed\jetified-standard-core-1.6.56\AndroidManifest.xml:46:13-49
+151            <intent-filter>
+151-->[com.razorpay:standard-core:1.6.56] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\873fd1d1002f282fc0a90f82b554206b\transformed\jetified-standard-core-1.6.56\AndroidManifest.xml:47:13-49:29
+152                <action android:name="android.intent.action.MAIN" />
+152-->[com.razorpay:standard-core:1.6.56] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\873fd1d1002f282fc0a90f82b554206b\transformed\jetified-standard-core-1.6.56\AndroidManifest.xml:29:13-65
+152-->[com.razorpay:standard-core:1.6.56] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\873fd1d1002f282fc0a90f82b554206b\transformed\jetified-standard-core-1.6.56\AndroidManifest.xml:29:21-62
+153            </intent-filter>
+154        </activity>
+155
+156        <provider
+156-->[com.razorpay:standard-core:1.6.56] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\873fd1d1002f282fc0a90f82b554206b\transformed\jetified-standard-core-1.6.56\AndroidManifest.xml:52:9-60:20
+157            android:name="androidx.startup.InitializationProvider"
+157-->[com.razorpay:standard-core:1.6.56] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\873fd1d1002f282fc0a90f82b554206b\transformed\jetified-standard-core-1.6.56\AndroidManifest.xml:53:13-67
+158            android:authorities="com.example.merlion_game_station.androidx-startup"
+158-->[com.razorpay:standard-core:1.6.56] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\873fd1d1002f282fc0a90f82b554206b\transformed\jetified-standard-core-1.6.56\AndroidManifest.xml:54:13-68
+159            android:exported="false" >
+159-->[com.razorpay:standard-core:1.6.56] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\873fd1d1002f282fc0a90f82b554206b\transformed\jetified-standard-core-1.6.56\AndroidManifest.xml:55:13-37
+160            <meta-data
+160-->[com.razorpay:standard-core:1.6.56] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\873fd1d1002f282fc0a90f82b554206b\transformed\jetified-standard-core-1.6.56\AndroidManifest.xml:57:13-59:52
+161                android:name="com.razorpay.RazorpayInitializer"
+161-->[com.razorpay:standard-core:1.6.56] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\873fd1d1002f282fc0a90f82b554206b\transformed\jetified-standard-core-1.6.56\AndroidManifest.xml:58:17-64
+162                android:value="androidx.startup" />
+162-->[com.razorpay:standard-core:1.6.56] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\873fd1d1002f282fc0a90f82b554206b\transformed\jetified-standard-core-1.6.56\AndroidManifest.xml:59:17-49
+163            <meta-data
+163-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\8ebdcbeff256ce6c40dbf3e57fada521\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+164                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+164-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\8ebdcbeff256ce6c40dbf3e57fada521\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+165                android:value="androidx.startup" />
+165-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\8ebdcbeff256ce6c40dbf3e57fada521\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+166            <meta-data
+166-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\13702c5b15f49cb95ff7ca2e1a5c4c05\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+167                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+167-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\13702c5b15f49cb95ff7ca2e1a5c4c05\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+168                android:value="androidx.startup" />
+168-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\13702c5b15f49cb95ff7ca2e1a5c4c05\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+169        </provider>
+170
+171        <activity
+171-->[com.razorpay:standard-core:1.6.56] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\873fd1d1002f282fc0a90f82b554206b\transformed\jetified-standard-core-1.6.56\AndroidManifest.xml:62:9-65:75
+172            android:name="com.razorpay.MagicXActivity"
+172-->[com.razorpay:standard-core:1.6.56] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\873fd1d1002f282fc0a90f82b554206b\transformed\jetified-standard-core-1.6.56\AndroidManifest.xml:63:13-55
+173            android:exported="false"
+173-->[com.razorpay:standard-core:1.6.56] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\873fd1d1002f282fc0a90f82b554206b\transformed\jetified-standard-core-1.6.56\AndroidManifest.xml:64:13-37
+174            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+174-->[com.razorpay:standard-core:1.6.56] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\873fd1d1002f282fc0a90f82b554206b\transformed\jetified-standard-core-1.6.56\AndroidManifest.xml:65:13-72
+175
+176        <meta-data
+176-->[com.razorpay:standard-core:1.6.56] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\873fd1d1002f282fc0a90f82b554206b\transformed\jetified-standard-core-1.6.56\AndroidManifest.xml:67:9-69:58
+177            android:name="com.razorpay.plugin.googlepay_all"
+177-->[com.razorpay:standard-core:1.6.56] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\873fd1d1002f282fc0a90f82b554206b\transformed\jetified-standard-core-1.6.56\AndroidManifest.xml:68:13-61
+178            android:value="com.razorpay.RzpGpayMerged" />
+178-->[com.razorpay:standard-core:1.6.56] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\873fd1d1002f282fc0a90f82b554206b\transformed\jetified-standard-core-1.6.56\AndroidManifest.xml:69:13-55
+179
+180        <activity
+180-->[com.google.android.gms:play-services-auth:21.1.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\034717986afcee9430f60e9226610de7\transformed\jetified-play-services-auth-21.1.0\AndroidManifest.xml:23:9-27:75
+181            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+181-->[com.google.android.gms:play-services-auth:21.1.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\034717986afcee9430f60e9226610de7\transformed\jetified-play-services-auth-21.1.0\AndroidManifest.xml:24:13-93
+182            android:excludeFromRecents="true"
+182-->[com.google.android.gms:play-services-auth:21.1.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\034717986afcee9430f60e9226610de7\transformed\jetified-play-services-auth-21.1.0\AndroidManifest.xml:25:13-46
+183            android:exported="false"
+183-->[com.google.android.gms:play-services-auth:21.1.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\034717986afcee9430f60e9226610de7\transformed\jetified-play-services-auth-21.1.0\AndroidManifest.xml:26:13-37
+184            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+184-->[com.google.android.gms:play-services-auth:21.1.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\034717986afcee9430f60e9226610de7\transformed\jetified-play-services-auth-21.1.0\AndroidManifest.xml:27:13-72
+185        <!--
+186            Service handling Google Sign-In user revocation. For apps that do not integrate with
+187            Google Sign-In, this service will never be started.
+188        -->
+189        <service
+189-->[com.google.android.gms:play-services-auth:21.1.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\034717986afcee9430f60e9226610de7\transformed\jetified-play-services-auth-21.1.0\AndroidManifest.xml:33:9-37:51
+190            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+190-->[com.google.android.gms:play-services-auth:21.1.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\034717986afcee9430f60e9226610de7\transformed\jetified-play-services-auth-21.1.0\AndroidManifest.xml:34:13-89
+191            android:exported="true"
+191-->[com.google.android.gms:play-services-auth:21.1.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\034717986afcee9430f60e9226610de7\transformed\jetified-play-services-auth-21.1.0\AndroidManifest.xml:35:13-36
+192            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+192-->[com.google.android.gms:play-services-auth:21.1.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\034717986afcee9430f60e9226610de7\transformed\jetified-play-services-auth-21.1.0\AndroidManifest.xml:36:13-107
+193            android:visibleToInstantApps="true" /> <!-- Needs to be explicitly declared on P+ -->
+193-->[com.google.android.gms:play-services-auth:21.1.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\034717986afcee9430f60e9226610de7\transformed\jetified-play-services-auth-21.1.0\AndroidManifest.xml:37:13-48
+194        <uses-library
+194-->[com.google.android.gms:play-services-maps:17.0.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\97ce52e0077c026e7569acdeb9aef655\transformed\jetified-play-services-maps-17.0.0\AndroidManifest.xml:33:9-35:40
+195            android:name="org.apache.http.legacy"
+195-->[com.google.android.gms:play-services-maps:17.0.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\97ce52e0077c026e7569acdeb9aef655\transformed\jetified-play-services-maps-17.0.0\AndroidManifest.xml:34:13-50
+196            android:required="false" />
+196-->[com.google.android.gms:play-services-maps:17.0.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\97ce52e0077c026e7569acdeb9aef655\transformed\jetified-play-services-maps-17.0.0\AndroidManifest.xml:35:13-37
+197
+198        <activity
+198-->[com.google.android.gms:play-services-base:18.3.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\32a647ddb032f67638fbccb9134f3cf5\transformed\jetified-play-services-base-18.3.0\AndroidManifest.xml:20:9-22:45
+199            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+199-->[com.google.android.gms:play-services-base:18.3.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\32a647ddb032f67638fbccb9134f3cf5\transformed\jetified-play-services-base-18.3.0\AndroidManifest.xml:20:19-85
+200            android:exported="false"
+200-->[com.google.android.gms:play-services-base:18.3.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\32a647ddb032f67638fbccb9134f3cf5\transformed\jetified-play-services-base-18.3.0\AndroidManifest.xml:22:19-43
+201            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+201-->[com.google.android.gms:play-services-base:18.3.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\32a647ddb032f67638fbccb9134f3cf5\transformed\jetified-play-services-base-18.3.0\AndroidManifest.xml:21:19-78
+202
+203        <meta-data
+203-->[com.google.android.gms:play-services-basement:18.3.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\8235f59d767cc8c1d07017adb49187ca\transformed\jetified-play-services-basement-18.3.0\AndroidManifest.xml:21:9-23:69
+204            android:name="com.google.android.gms.version"
+204-->[com.google.android.gms:play-services-basement:18.3.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\8235f59d767cc8c1d07017adb49187ca\transformed\jetified-play-services-basement-18.3.0\AndroidManifest.xml:22:13-58
+205            android:value="@integer/google_play_services_version" />
+205-->[com.google.android.gms:play-services-basement:18.3.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\8235f59d767cc8c1d07017adb49187ca\transformed\jetified-play-services-basement-18.3.0\AndroidManifest.xml:23:13-66
+206
+207        <receiver
+207-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\13702c5b15f49cb95ff7ca2e1a5c4c05\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+208            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+208-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\13702c5b15f49cb95ff7ca2e1a5c4c05\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+209            android:directBootAware="false"
+209-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\13702c5b15f49cb95ff7ca2e1a5c4c05\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+210            android:enabled="true"
+210-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\13702c5b15f49cb95ff7ca2e1a5c4c05\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+211            android:exported="true"
+211-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\13702c5b15f49cb95ff7ca2e1a5c4c05\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+212            android:permission="android.permission.DUMP" >
+212-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\13702c5b15f49cb95ff7ca2e1a5c4c05\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+213            <intent-filter>
+213-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\13702c5b15f49cb95ff7ca2e1a5c4c05\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+214                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+214-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\13702c5b15f49cb95ff7ca2e1a5c4c05\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+214-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\13702c5b15f49cb95ff7ca2e1a5c4c05\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+215            </intent-filter>
+216            <intent-filter>
+216-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\13702c5b15f49cb95ff7ca2e1a5c4c05\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+217                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+217-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\13702c5b15f49cb95ff7ca2e1a5c4c05\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+217-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\13702c5b15f49cb95ff7ca2e1a5c4c05\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+218            </intent-filter>
+219            <intent-filter>
+219-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\13702c5b15f49cb95ff7ca2e1a5c4c05\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+220                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+220-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\13702c5b15f49cb95ff7ca2e1a5c4c05\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+220-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\13702c5b15f49cb95ff7ca2e1a5c4c05\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+221            </intent-filter>
+222            <intent-filter>
+222-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\13702c5b15f49cb95ff7ca2e1a5c4c05\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+223                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+223-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\13702c5b15f49cb95ff7ca2e1a5c4c05\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+223-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\WINDOWS\.gradle\caches\8.10.2\transforms\13702c5b15f49cb95ff7ca2e1a5c4c05\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+224            </intent-filter>
+225        </receiver>
+226    </application>
+227
+228</manifest>
